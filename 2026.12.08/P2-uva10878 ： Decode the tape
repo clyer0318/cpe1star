@@ -1,0 +1,21 @@
+input()
+result = ""
+while True:
+    try:
+        n = input()
+    except EOFError:
+        break
+
+    if n == "___________":
+        break
+
+    binary = ""
+    for ch in n:
+        if ch == 'o':
+            binary += '1'
+        elif ch == ' ':
+            binary += '0'
+
+    demical = int(binary, 2)
+    result += chr(demical)
+print(result, end='')
